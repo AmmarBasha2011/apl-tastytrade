@@ -1,0 +1,20 @@
+{
+  "name": "tastytrade",
+  "package": "tastytrade",
+  "version": "1.0.0",
+  "title": "مكتبة tastytrade — مكتبة tastytrade للغة APL للغة APL",
+  "description": "مكتبة tastytrade للغة APL. كلمات عربية للغة APL تلف حزمة tastytrade.",
+  "entry": "tastytrade_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tastytrade"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tastytrade"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tastytrade"
+}
