@@ -3,7 +3,7 @@
  "package": "tastytrade",
  "version": "1.0.0",
  "title": "مكتبة tastytrade للغة APL",
- "description": "مكتبة tastytrade للغة APL. كلمات عربية للغة APL تلف حزمة tastytrade.",
+ "description": "تداول عبر Tastytrade بواجهة غير متزامنة بأسماء عربية: الحسابات والأوامر.",
  "entry": "tastytrade_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
